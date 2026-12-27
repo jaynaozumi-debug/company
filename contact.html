@@ -224,9 +224,10 @@
   form.contact-form{ display:flex; flex-direction:column; gap:14px; }
   form.contact-form label{ display:flex; flex-direction:column; gap:6px; font-size:0.82rem; font-weight:700; }
   form.contact-form input, form.contact-form textarea{
-    font:inherit; padding:13px 14px; border-radius:12px; border:none;
-    background:rgba(255,255,255,0.95); color:var(--ink);
+    font:inherit; padding:13px 14px; border-radius:12px; border:1.5px solid rgba(28,35,31,0.18);
+    background:var(--cream); color:var(--ink); transition:border-color .2s, background .2s;
   }
+  form.contact-form input:focus, form.contact-form textarea:focus{ outline:none; border-color:var(--green); background:var(--white); box-shadow:0 0 0 3px var(--green-pale); }
   form.contact-form textarea{ min-height:110px; resize:vertical; }
   form.contact-form button{ margin-top:6px; align-self:flex-start; border:none; cursor:pointer; font:inherit; }
 

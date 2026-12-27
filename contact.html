@@ -313,15 +313,14 @@
           <h2 style="font-size:clamp(1.3rem,2.4vw,1.7rem);">合同会社JAM STATE</h2>
           <ul class="info-list">
             <li><b>所在地</b><span>〒150-0021<br>東京都渋谷区恵比寿西二丁目8番4号<br>EX恵比寿 西ビル5階</span></li>
-            <li><b>TEL</b><span>ご記入ください</span></li>
-            <li><b>Email</b><span>ご記入ください</span></li>
+            <li><b>Email</b><span><a href="mailto:jay.kajino@gmail.com">jay.kajino@gmail.com</a></span></li>
             <li><b>SNS</b><span><a href="https://www.tiktok.com/@jayshiten" target="_blank" rel="noopener">TikTok @jayshiten</a><br><a href="https://www.instagram.com/jay.grap/" target="_blank" rel="noopener">Instagram @jay.grap</a><br>Facebook jay kajino</span></li>
             <li><b>受付時間</b><span>平日 10:00〜18:00</span></li>
           </ul>
         </div>
         <div>
           <p class="eyebrow"><svg class="sun" viewBox="0 0 100 100"><use href="#sunflower"/></svg>FORM</p>
-          <form class="contact-form">
+          <form class="contact-form" id="contactForm">
             <label>
               お名前
               <input type="text" name="name" autocomplete="name" required>
@@ -380,6 +379,14 @@
       ul.querySelectorAll('a').forEach(a => a.removeAttribute('style'));
       cta.removeAttribute('style');
     }
+  });
+
+  document.getElementById('contactForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const f = e.target;
+    const subject = `【お問い合わせ】${f.name.value}様より`;
+    const body = `お名前：${f.name.value}\nメールアドレス：${f.email.value}\n\n${f.message.value}`;
+    location.href = `mailto:jay.kajino@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
 
   document.getElementById('year').textContent = new Date().getFullYear();

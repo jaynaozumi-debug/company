@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /meishi/
+Disallow: /preview/
+Disallow: /pdrn_focus_line/
+
+Sitemap: https://jam-state.com/sitemap.xml

@@ -164,12 +164,13 @@
   .reveal.in{ opacity:1; transform:none; }
 
   /* ---------- ceo greeting ---------- */
-  .ceo-grid{ display:grid; grid-template-columns:220px 1fr; gap:clamp(28px,5vw,56px); align-items:start; }
+  .ceo-grid{ display:grid; grid-template-columns:240px 1fr; gap:clamp(28px,5vw,56px); align-items:start; }
   .ceo-portrait{
-    width:220px; height:220px; border-radius:50%;
-    background:linear-gradient(150deg, var(--green), var(--green-deep));
-    display:flex; align-items:center; justify-content:center;
+    width:240px; aspect-ratio:4/5; border-radius:28px; overflow:hidden;
+    background:var(--green-pale); box-shadow:0 12px 30px rgba(47,110,74,0.18);
+    transform:rotate(-2deg);
   }
+  .ceo-portrait img{ width:100%; height:100%; object-fit:cover; object-position:center 20%; display:block; }
   .ceo-portrait .sun{ width:96px; height:96px; }
   .ceo-quote{ font-size:clamp(1.15rem,2vw,1.4rem); font-weight:700; color:var(--green-deep); line-height:1.8; margin:0 0 1em; }
   .ceo-body p{ max-width:34em; color:#3a4238; }
@@ -315,7 +316,7 @@
     <div class="wrap reveal">
       <div class="ceo-grid">
         <div class="ceo-portrait">
-          <svg class="sun" viewBox="0 0 100 100" aria-hidden="true"><use href="#sunflower"/></svg>
+          <img src="img/ceo.jpg" alt="代表社員 楫野直純（ライブコマースフェスティバル2026 登壇時）">
         </div>
         <div>
           <p class="ceo-quote">「売れる仕組み」を、クリエイターとブランドの両方の当たり前にしたい。</p>

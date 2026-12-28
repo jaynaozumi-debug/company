@@ -250,6 +250,17 @@
   .achv li::before{ content:"★"; position:absolute; left:0; color:var(--yellow-deep); }
   .achv b{ color:var(--green-deep); }
   .note{ font-size:.76rem; color:#5c6459; margin:10px 0 0; }
+  .service-photo{ margin:-32px -28px 4px; aspect-ratio:16/10; overflow:hidden; border-radius:22px 22px 0 0; }
+  .service-photo img{ width:100%; height:100%; object-fit:cover; display:block; transition:transform .6s; }
+  .service-card:hover .service-photo img{ transform:scale(1.06); }
+  .service-card{ overflow:hidden; }
+  .proof{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:14px; }
+  .proof.one{ grid-template-columns:1fr; }
+  .proof a{ display:block; border-radius:12px; overflow:hidden; border:1px solid rgba(28,35,31,.12); }
+  .proof img{ width:100%; aspect-ratio:3/4; object-fit:cover; object-position:top; display:block; transition:transform .3s; }
+  .proof.one img{ aspect-ratio:16/10; object-position:center; }
+  .proof a:hover img{ transform:scale(1.05); }
+  .proof-cap{ font-size:.74rem; color:#5c6459; margin:6px 0 0; }
 </style>
 </head>
 <body>
@@ -320,6 +331,7 @@
     <div class="wrap reveal">
       <div class="service-grid">
         <div class="service-card">
+          <div class="service-photo"><img src="img/svc_creator.jpg" alt="スマートフォンでショート動画を撮影する様子" loading="lazy"></div>
           <div class="service-icon"><svg class="sun" viewBox="0 0 100 100"><use href="#sunflower"/></svg></div>
           <span class="service-tag">CREATOR</span>
           <h3>TikTok Shopクリエイター事業</h3>
@@ -331,8 +343,15 @@
               <li><b>200名以上</b> のクリエイターが集まるコミュニティを運営</li>
             </ul>
             <p class="note">※クリエイター事務所 準備中</p>
+            <div class="proof">
+              <a href="img/rank1.jpg" target="_blank" rel="noopener"><img src="img/rank1.jpg" alt="TikTok Shop ランキング1位" loading="lazy"></a>
+              <a href="img/rank2.jpg" target="_blank" rel="noopener"><img src="img/rank2.jpg" alt="TikTok Shop ランキング1位" loading="lazy"></a>
+              <a href="img/rank3.jpg" target="_blank" rel="noopener"><img src="img/rank3.jpg" alt="売上急上昇ランキング2位" loading="lazy"></a>
+            </div>
+            <p class="proof-cap">※他のクリエイターの情報はぼかして掲載しています</p>
         </div>
         <div class="service-card">
+          <div class="service-photo"><img src="img/svc_consulting.jpg" alt="代表による講演の様子" loading="lazy"></div>
           <div class="service-icon"><svg class="sun" viewBox="0 0 100 100"><use href="#sunflower"/></svg></div>
           <span class="service-tag">CONSULTING</span>
           <h3>SNSコンサルティング事業</h3>
@@ -343,8 +362,11 @@
               <li>カスタマーサクセス人材の育成</li>
               <li>TikTok Shopアカウントの運用代行</li>
             </ul>
+            <div class="proof one"><a href="img/event_panel.jpg" target="_blank" rel="noopener"><img src="img/event_panel.jpg" alt="ライブコマースフェスティバルでのトークセッション登壇" loading="lazy"></a></div>
+            <p class="proof-cap">ライブコマースフェスティバル 2026 登壇</p>
         </div>
         <div class="service-card">
+          <div class="service-photo"><img src="img/svc_affiliate.jpg" alt="スマートフォンでSNSを見る様子" loading="lazy"></div>
           <div class="service-icon"><svg class="sun" viewBox="0 0 100 100"><use href="#sunflower"/></svg></div>
           <span class="service-tag">AFFILIATE</span>
           <h3>SNSアフィリエイト事業</h3>
@@ -354,6 +376,8 @@
               <li>Yogibo 月間売上 <b>日本一</b>（2026年10月・11月）</li>
               <li>マジックジョン 売上 <b>日本一</b>（2025年）</li>
             </ul>
+            <div class="proof one"><a href="img/haier.jpg" target="_blank" rel="noopener"><img src="img/haier.jpg" alt="ハイアールジャパンとのライブ配信の告知" loading="lazy" style="object-position:top"></a></div>
+            <p class="proof-cap">ハイアールジャパンとのライブコラボ配信</p>
         </div>
       </div>
     </div>

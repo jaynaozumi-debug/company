@@ -140,6 +140,15 @@
   .svc .tag{ font-family:var(--en); font-weight:900; font-size:.72rem; letter-spacing:.16em; color:var(--green-deep); }
   .svc .note{ font-size:.74rem; color:#5c6459; margin:0; }
   .svc-grid{ align-items:stretch; }
+  .results-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(16px,2vw,30px); margin-top:34px; align-items:start; }
+  .res{ margin:0; background:var(--white); border:3px solid var(--ink); border-radius:26px; box-shadow:0 7px 0 var(--ink); overflow:hidden; transition:transform .25s; }
+  .res:nth-child(odd){ transform:rotate(-1.5deg); } .res:nth-child(even){ transform:rotate(1.5deg) translateY(18px); }
+  .res:hover{ transform:rotate(0) translateY(-6px); }
+  .res img{ width:100%; aspect-ratio:3/4; object-fit:cover; object-position:top; border-bottom:3px solid var(--ink); }
+  .res figcaption{ padding:12px 16px 16px; font-weight:900; font-size:.9rem; line-height:1.5; }
+  .res figcaption b{ display:block; font-family:var(--display); font-weight:400; color:var(--green-deep); font-size:1.25rem; }
+  .res-note{ font-size:.76rem; color:#5c6459; margin-top:34px; }
+  @media (max-width:900px){ .results-grid{ grid-template-columns:repeat(2,1fr); } }
   .wave-top{ display:block; width:100%; height:clamp(40px,6vw,90px); }
 
   /* ---------- partners banner ---------- */
@@ -323,6 +332,23 @@
     </div>
   </section>
 
+  <!-- RESULTS -->
+  <section class="sec" style="padding-bottom:clamp(40px,6vw,80px)">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="label"><svg viewBox="0 0 100 100"><use href="#sunflower"/></svg>RESULTS</p>
+        <h2 class="big-title">数字で見る、<em>JAM STATE</em></h2>
+      </div>
+      <div class="results-grid">
+        <figure class="res reveal"><img src="img/rank1.jpg" alt="TikTok Shop ランキングで1位（GMV 443.7万円）" loading="lazy"><figcaption><b>1位</b>TikTok Shop 動画ランキング</figcaption></figure>
+        <figure class="res reveal" style="transition-delay:.1s"><img src="img/rank2.jpg" alt="TikTok Shop ランキングで1位（GMV 185.3万円）" loading="lazy"><figcaption><b>1位</b>TikTok Shop 動画ランキング</figcaption></figure>
+        <figure class="res reveal" style="transition-delay:.2s"><img src="img/rank3.jpg" alt="ブラックフライデー 売上急上昇ランキングで2位" loading="lazy"><figcaption><b>2位</b>ブラックフライデー 売上急上昇ランキング</figcaption></figure>
+        <figure class="res reveal" style="transition-delay:.3s"><img src="img/haier.jpg" alt="ハイアールジャパンとのライブ配信の告知" loading="lazy"><figcaption><b>LIVE</b>日本初、ハイアールジャパンとのライブコラボ配信</figcaption></figure>
+      </div>
+      <p class="res-note">※ランキング画像は、他のクリエイターの情報をぼかして掲載しています。</p>
+    </div>
+  </section>
+
   <!-- PARTNERS -->
   <section class="sec partners">
     <div class="wrap reveal" style="text-align:center">
@@ -371,7 +397,7 @@
   fill('pt2', partners.slice(half).concat(partners.slice(half)), n => `<div class="p-banner">${sun}${n}</div>`);
   document.getElementById('ptList').innerHTML = partners.map(n => `<li>${n}</li>`).join('');
 
-  const photos = ['gal1','gal2','gal3','gal4','gal5','gal6'];
+  const photos = ['gal1','gal2','gal3','gal4','gal5','gal6','gal7','gal8','gal9','gal10'];
   fill('gal', photos, p => `<figure><img src="img/${p}.jpg" alt="" loading="lazy"></figure>`);
 
   document.querySelectorAll('img').forEach(i => { const f = () => i.parentElement.classList.add('noimg'); if (i.complete && !i.naturalWidth) f(); else i.addEventListener('error', f); });

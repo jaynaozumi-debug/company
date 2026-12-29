@@ -268,6 +268,10 @@
   .proofs figure{ margin:0; border:3px solid var(--ink); border-radius:22px; overflow:hidden; box-shadow:0 6px 0 var(--ink); background:var(--white); }
   .proofs img{ width:100%; aspect-ratio:3/4; object-fit:cover; object-position:top; }
   .proofs figcaption{ padding:10px 14px; font-weight:900; font-size:.85rem; }
+  .ai-hl{ display:grid; grid-template-columns:300px 1fr; gap:clamp(18px,3vw,40px); align-items:center; margin:26px 0 6px; }
+  .ai-hl p{ margin:0; font-weight:700; font-size:clamp(1.05rem,1.8vw,1.4rem); line-height:1.8; } .ai-hl b{ background:linear-gradient(transparent 62%, var(--yellow) 62%); }
+  .ai-stat{ background:#def2fa !important; }
+  @media (max-width:800px){ .ai-hl{ grid-template-columns:1fr; } }
   .collab-ph{ display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; background:#fff6c2 !important; } .collab-ph span{ font-size:3.4rem; line-height:1; } .collab-ph b{ font-family:var(--display); font-weight:400; font-size:1.4rem; }
   .note2{ font-size:.76rem; color:#5c6459; margin-top:16px; }
 
@@ -362,7 +366,7 @@
   <section class="sec" style="padding-top:0">
     <div class="wrap">
       <div class="reveal"><p class="label"><svg viewBox="0 0 100 100"><use href="#sunflower"/></svg>AI × CREATIVE</p><h2 class="big-title">AIで、<em>まるごと</em>実現。</h2></div>
-      <p class="reveal" style="max-width:40em;font-weight:700">AIを使った企画から動画編集、投稿、分析までを一貫して実現。その他、ホームページなど、あなたが作りたいものをすべて実現します。</p><ol class="flow ai reveal"><li><b>企画</b><span>AIで売れる切り口を見つけ、企画をつくります。</span></li><li><b>動画編集</b><span>AIを活用して、スピーディーに編集します。</span></li><li><b>投稿</b><span>各SNSに合わせて投稿・配信します。</span></li><li><b>分析</b><span>数字を分析して、次の企画に活かします。</span></li></ol><div class="chips reveal"><span class="chip">ホームページ制作</span><span class="chip">LP制作</span><span class="chip">動画制作</span><span class="chip">その他なんでも</span></div><p class="note2">※ブランド制作事業 準備中</p>
+      <p class="reveal" style="max-width:40em;font-weight:700">AIを使った企画から動画編集、投稿、分析までを一貫して実現。その他、ホームページなど、あなたが作りたいものをすべて実現します。</p><div class="ai-hl reveal"><div class="stat ai-stat"><span class="don" aria-hidden="true">爆速！</span><div class="k">企画から投稿まで</div><div class="v"><span class="pre">最短</span><span class="n" data-to="30">0</span><small>分</small></div><div class="s">たった一人でも</div></div><p>最新のAIを使っているからこそ、<b>たった一人でも、動画の企画から投稿まで最短30分</b>を実現しています。</p></div><ol class="flow ai reveal"><li><b>企画</b><span>AIで売れる切り口を見つけ、企画をつくります。</span></li><li><b>動画編集</b><span>AIを活用して、スピーディーに編集します。</span></li><li><b>投稿</b><span>各SNSに合わせて投稿・配信します。</span></li><li><b>分析</b><span>数字を分析して、次の企画に活かします。</span></li></ol><div class="chips reveal"><span class="chip">ホームページ制作</span><span class="chip">LP制作</span><span class="chip">動画制作</span><span class="chip">その他なんでも</span></div><p class="note2">※ブランド制作事業 準備中</p>
     </div>
   </section>
   <section class="sec" style="padding-top:0">

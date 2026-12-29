@@ -245,10 +245,10 @@
     <svg class="hero-sun-big" viewBox="0 0 100 100" aria-hidden="true"><use href="#sunflower"/></svg>
     <div id="petals" aria-hidden="true"></div>
 
-    <div class="float-ph fp1"><img src="img/ev-hall-panel.jpg" alt=""></div>
+    <div class="float-ph fp1"><img src="img/hero-smiles.jpg" alt="" style="object-position:center 30%"></div>
     <div class="float-ph fp2"><img src="img/ev-networking.jpg" alt="" style="object-position:center 70%"></div>
-    <div class="float-ph fp3"><img src="img/ev-audience.jpg" alt=""></div>
-    <div class="float-ph fp4"><img src="img/ev-panel4.jpg" alt="" style="object-position:40% center"></div>
+    <div class="float-ph fp3"><img src="img/hero-talk.jpg" alt=""></div>
+    <div class="float-ph fp4"><img src="img/haier.jpg" alt="" style="object-position:center 30%"></div>
 
     <div class="sticker st1">TikTok<br>Shop<br>CREATOR</div>
     <div class="sticker st2">SNS<br>COMMERCE<br>♥</div>
@@ -398,7 +398,7 @@
   fill('pt2', partners.slice(half).concat(partners.slice(half)), n => `<div class="p-banner">${sun}${n}</div>`);
   document.getElementById('ptList').innerHTML = partners.map(n => `<li>${n}</li>`).join('');
 
-  const photos = ['gal1','ev-mingle','ev-summit','gal7','ev-summit-v'];
+  const photos = ['ev-panel4','ev-mingle','ev-summit','ev-hall-panel','ev-summit-v','ev-audience'];
   fill('gal', photos, p => `<figure><img src="img/${p}.jpg" alt="" loading="lazy"></figure>`);
 
   document.querySelectorAll('img').forEach(i => { const f = () => i.parentElement.classList.add('noimg'); if (i.complete && !i.naturalWidth) f(); else i.addEventListener('error', f); });

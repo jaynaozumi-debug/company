@@ -323,6 +323,14 @@
   .kh-tag{ flex:none; font-family:var(--en); font-weight:900; letter-spacing:.14em; font-size:.8rem; background:var(--sky); border:3px solid var(--ink); border-radius:999px; padding:6px 14px; }
   .knowhow p{ margin:0; font-weight:700; font-size:clamp(1rem,1.6vw,1.25rem); line-height:1.7; } .knowhow b{ background:linear-gradient(transparent 62%, var(--yellow) 62%); }
   @media (max-width:700px){ .knowhow{ flex-direction:column; align-items:flex-start; } }
+  .spirit{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(18px,2.6vw,36px); margin-top:24px; }
+  .sp{ border:3px solid var(--ink); border-radius:34px; box-shadow:0 8px 0 var(--ink); padding:clamp(28px,4vw,56px); }
+  .sp1{ background:var(--pink); transform:rotate(-1.2deg); } .sp2{ background:var(--sky); transform:rotate(1deg); }
+  .sp h2{ font-family:var(--display); font-weight:400; font-size:clamp(2rem,4.6vw,3.8rem); line-height:1.3; }
+  .sp1 h2{ font-size:clamp(2.9rem,6vw,5rem); }
+  .sp .sub{ font-family:var(--display); font-size:clamp(1.05rem,1.8vw,1.4rem); margin:.5em 0 0; display:inline-block; background:var(--white); border:3px solid var(--ink); border-radius:999px; padding:.15em .9em; }
+  .sp p{ font-weight:700; margin:1em 0 0; }
+  @media (max-width:900px){ .spirit{ grid-template-columns:1fr; } .sp1,.sp2{ transform:none; } }
   .pos{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(16px,2.2vw,30px); margin-top:30px; }
   .job{ background:var(--white); border:3px solid var(--ink); border-radius:28px; box-shadow:0 7px 0 var(--ink); padding:clamp(22px,2.6vw,32px); display:flex; flex-direction:column; gap:8px; }
   .job .type{ align-self:flex-start; font-weight:900; font-size:.75rem; border:2px solid var(--ink); border-radius:999px; padding:2px 12px; background:var(--yellow); }
@@ -401,6 +409,15 @@
   <section class="sec" style="padding-top:0">
     <div class="wrap">
       <div class="knowhow reveal"><span class="kh-tag">KNOW-HOW</span><p>代表自身が現場で培った<b>売れる動画のつくり方、SNSマーケティング、購買心理学</b>を通じたノウハウを、惜しみなく提供します。また、<b>最新のAIを使った動画編集や企画</b>、ホームページやLPの構築まで学べます。</p></div>
+    </div>
+  </section>
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="reveal"><p class="label"><svg viewBox="0 0 100 100"><use href="#sunflower"/></svg>OUR SPIRIT</p></div>
+      <div class="spirit">
+        <div class="sp sp1 reveal"><h2>人生は、<br>挑戦だ！</h2><p>「やったことがない」は、できない理由にはなりません。新しいSNS、新しい売り方、新しいAI。変化の速い世界だからこそ、一歩踏み出す人を全力で応援します。失敗も、次の挑戦へのいちばんの材料です。</p></div>
+        <div class="sp sp2 reveal" style="transition-delay:.12s"><h2>あなたの長所を、<br>最大限に伸ばす。</h2><p class="sub">そして、互いの長所で補い合う。</p><p>話すのが得意な人、編集が得意な人、数字に強い人。全員が同じである必要はありません。一人ひとりの得意を最大限に伸ばし、苦手はチームの誰かの得意で補い合う。一人では届かない結果を、みんなでつくります。</p></div>
+      </div>
     </div>
   </section>
   <section class="sec">

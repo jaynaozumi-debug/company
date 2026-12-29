@@ -138,7 +138,7 @@
   .achv{ list-style:none; margin:6px 0 4px; padding:14px 0 0; border-top:2px dashed rgba(28,35,31,.25); display:flex; flex-direction:column; gap:8px; }
   .achv li{ display:flex; gap:10px; align-items:baseline; font-size:.86rem; font-weight:700; line-height:1.55; }
   .achv li::before{ content:"★"; color:var(--yellow-deep); flex:none; }
-  .achv b{ font-family:var(--display); font-weight:400; font-size:1.15rem; color:var(--green-deep); }
+  .achv b{ display:block; font-family:var(--display); font-weight:400; font-size:1.2rem; line-height:1.35; color:var(--green-deep); margin-top:2px; }
   .svc .tag{ font-family:var(--en); font-weight:900; font-size:.72rem; letter-spacing:.16em; color:var(--green-deep); }
   .svc .note{ font-size:.74rem; color:#5c6459; margin:0; }
   .svc-grid{ align-items:stretch; }
@@ -200,10 +200,11 @@
     .menu-btn{ display:block; }
     .story-grid,.svc-grid{ grid-template-columns:1fr; }
     .story-card:nth-child(n){ transform:none; }
-    .fp1{ left:-4%; top:13%; } .fp2{ right:-5%; top:11%; } .fp3{ left:-5%; bottom:8%; } .fp4{ right:-5%; bottom:6%; }
-    .st1{ left:36%; top:14%; width:84px; } .st3,.st2{ display:none; }
+    .hero{ min-height:auto; padding:300px 0 230px; }
+    .fp1{ left:-4%; top:98px; width:128px; } .fp2{ right:-5%; top:92px; width:118px; }
+    .st1{ left:50%; translate:-50% 0; top:150px; bottom:auto; width:82px; } .st3,.st2{ display:none; }
     .hero-title{ padding:0 22px; width:100%; } .hero-title .lede br{ display:none; }
-    .fp3,.fp4{ bottom:3%; width:110px; }
+    .fp3{ left:-5%; bottom:56px; width:112px; } .fp4{ right:-5%; bottom:40px; width:112px; }
   }
   @media (prefers-reduced-motion: reduce){
     *,*::before,*::after{ animation:none !important; transition:none !important; }
@@ -323,13 +324,13 @@
         </div>
         <div class="svc-grid">
           <a class="svc reveal" href="/creator"><span class="icon">📱</span><span class="tag">CREATOR</span><h3>TikTok Shop<br>クリエイター事業</h3><p>自ら発信者として、ショート動画で商品の魅力を届けて販売。さらにスクールを通じて、売れるクリエイターを育成しています。</p>
-            <ul class="achv"><li><span>代表自身の月間GMV 最高<b>1,700万円</b>（動画のみ）</span></li><li><span>TikTok Shop 動画ランキング<b>1位</b>2回・<b>2位</b>1回</span></li><li><span>育成クリエイターが最短<b>3ヶ月</b>でGMV<b>1,000万円</b>超え</span></li><li><span><b>200名</b>以上のクリエイターが集まるコミュニティを運営</span></li></ul>
+            <ul class="achv"><li><span>代表自身の月間GMV（動画のみ）<b>最高1,700万円</b></span></li><li><span>TikTok Shop 動画ランキング<b>1位2回・2位1回</b></span></li><li><span>育成クリエイターのGMV<b>最短3ヶ月で1,000万円超え</b></span></li><li><span>クリエイターが集まるコミュニティ<b>200名以上</b></span></li></ul>
             <p class="note">※クリエイター事務所 開設準備中</p><span class="go">MORE →</span></a>
           <a class="svc reveal" href="/consulting" style="transition-delay:.12s"><span class="icon">💡</span><span class="tag">CONSULTING</span><h3>SNS<br>コンサルティング事業</h3><p>TikTok Shopで成果を出してきた知見を、企業・団体へ。登壇から人材育成、運用の実務までお任せいただけます。</p>
             <ul class="achv"><li><span>イベント登壇・講演</span></li><li><span>TikTok Shopスクール・教育事業の開発</span></li><li><span>カスタマーサクセス人材の育成</span></li><li><span>TikTok Shopアカウントの運用代行</span></li></ul>
             <span class="go">MORE →</span></a>
           <a class="svc reveal" href="/affiliate" style="transition-delay:.24s"><span class="icon">🤝</span><span class="tag">AFFILIATE</span><h3>SNS<br>アフィリエイト事業</h3><p>TikTok Shopに限らず、YouTubeショート・Instagram・ライブコマースなどを活用し、ライブ配信や動画で商品を販売します。</p>
-            <ul class="achv"><li><span>日本初、Haier Japanとの<b>ライブコラボ配信</b></span></li><li><span>Yogibo 月間売上<b>日本一</b>（2026年10月・11月）</span></li><li><span>マジックジョン 売上<b>日本一</b>（2025年）</span></li></ul>
+            <ul class="achv"><li><span>日本初、Haier Japanとの<b>ライブコラボ配信</b></span></li><li><span>Yogibo 月間売上（2026年10月・11月）<b>日本一</b></span></li><li><span>マジックジョン 売上（2025年）<b>日本一</b></span></li><li><span>最新のAIで、動画の企画から投稿まで<b>最短30分</b></span></li></ul>
             <span class="go">MORE →</span></a>
         </div>
       </div>

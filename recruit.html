@@ -138,7 +138,7 @@
   .achv{ list-style:none; margin:6px 0 4px; padding:14px 0 0; border-top:2px dashed rgba(28,35,31,.25); display:flex; flex-direction:column; gap:8px; }
   .achv li{ display:flex; gap:10px; align-items:baseline; font-size:.86rem; font-weight:700; line-height:1.55; }
   .achv li::before{ content:"★"; color:var(--yellow-deep); flex:none; }
-  .achv b{ font-family:var(--display); font-weight:400; font-size:1.15rem; color:var(--green-deep); }
+  .achv b{ display:block; font-family:var(--display); font-weight:400; font-size:1.2rem; line-height:1.35; color:var(--green-deep); margin-top:2px; }
   .svc .tag{ font-family:var(--en); font-weight:900; font-size:.72rem; letter-spacing:.16em; color:var(--green-deep); }
   .svc .note{ font-size:.74rem; color:#5c6459; margin:0; }
   .svc-grid{ align-items:stretch; }
@@ -200,10 +200,11 @@
     .menu-btn{ display:block; }
     .story-grid,.svc-grid{ grid-template-columns:1fr; }
     .story-card:nth-child(n){ transform:none; }
-    .fp1{ left:-4%; top:13%; } .fp2{ right:-5%; top:11%; } .fp3{ left:-5%; bottom:8%; } .fp4{ right:-5%; bottom:6%; }
-    .st1{ left:36%; top:14%; width:84px; } .st3,.st2{ display:none; }
+    .hero{ min-height:auto; padding:300px 0 230px; }
+    .fp1{ left:-4%; top:98px; width:128px; } .fp2{ right:-5%; top:92px; width:118px; }
+    .st1{ left:50%; translate:-50% 0; top:150px; bottom:auto; width:82px; } .st3,.st2{ display:none; }
     .hero-title{ padding:0 22px; width:100%; } .hero-title .lede br{ display:none; }
-    .fp3,.fp4{ bottom:3%; width:110px; }
+    .fp3{ left:-5%; bottom:56px; width:112px; } .fp4{ right:-5%; bottom:40px; width:112px; }
   }
   @media (prefers-reduced-motion: reduce){
     *,*::before,*::after{ animation:none !important; transition:none !important; }
@@ -272,6 +273,7 @@
   .ai-hl p{ margin:0; font-weight:700; font-size:clamp(1.05rem,1.8vw,1.4rem); line-height:1.8; } .ai-hl b{ background:linear-gradient(transparent 62%, var(--yellow) 62%); }
   .ai-stat{ background:#def2fa !important; }
   @media (max-width:800px){ .ai-hl{ grid-template-columns:1fr; } }
+  .kimochi{ font-weight:700; font-size:clamp(1.05rem,1.8vw,1.35rem); margin:0 0 6px; } .kimochi b{ background:linear-gradient(transparent 62%, var(--yellow) 62%); }
   .collab-ph{ display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; background:#fff6c2 !important; } .collab-ph span{ font-size:3.4rem; line-height:1; } .collab-ph b{ font-family:var(--display); font-weight:400; font-size:1.4rem; }
   .note2{ font-size:.76rem; color:#5c6459; margin-top:16px; }
 
@@ -404,7 +406,7 @@
   <section class="sec">
     <div class="wrap">
       <div class="reveal"><p class="label"><svg viewBox="0 0 100 100"><use href="#sunflower"/></svg>POSITIONS</p><h2 class="big-title"><em>募集中</em>のポジション</h2></div>
-      <div class="pos"><div class="job reveal"><span class="type">提携</span><h3>TikTok Shopクリエイター</h3><dl><dt>仕事内容</dt><dd>ショート動画やライブ配信で、ブランドの商品を紹介・販売します。</dd><dt>こんな方に</dt><dd>発信が好きな方、TikTok Shopで結果を出したい方。未経験でも歓迎です。</dd></dl></div><div class="job reveal"><span class="type">業務委託・アルバイト</span><h3>TikTok Shop運用スタッフ</h3><dl><dt>仕事内容</dt><dd>企業アカウントの運用、商品登録、クリエイターとのやりとり、数字の分析などを担当します。</dd><dt>こんな方に</dt><dd>SNSが好きな方、コツコツ数字を追うのが得意な方。</dd></dl></div><div class="job reveal"><span class="type">業務委託</span><h3>ライブ配信・出演・サポート</h3><dl><dt>仕事内容</dt><dd>ライブ配信への出演や、配信の準備・進行のサポートを担当します。</dd><dt>こんな方に</dt><dd>人前で話すのが好きな方、ライブ配信の出演や裏方に興味がある方。</dd></dl></div><div class="job reveal"><span class="type">インターン</span><h3>インターン</h3><dl><dt>仕事内容</dt><dd>ライブ配信の出演から、クリエイター支援やイベント運営まで、さまざまな業務を一緒に経験します。</dd><dt>こんな方に</dt><dd>学生の方、SNSコマースの仕事に挑戦したい方。</dd></dl></div></div><p class="note2">※働き方・報酬・勤務地は、ご経験やご希望をうかがったうえで面談にてご相談します。</p>
+      <div class="pos"><div class="job reveal"><span class="type">提携</span><h3>TikTok Shopクリエイター</h3><dl><dt>仕事内容</dt><dd>ショート動画やライブ配信で、ブランドの商品を紹介・販売します。現場を知っているからこそ、クリエイターの気持ちを最大限に理解してサポートします。</dd><dt>こんな方に</dt><dd>発信が好きな方、TikTok Shopで結果を出したい方。未経験でも歓迎です。</dd></dl></div><div class="job reveal"><span class="type">業務委託・アルバイト</span><h3>TikTok Shop運用スタッフ</h3><dl><dt>仕事内容</dt><dd>企業アカウントの運用、商品登録、クリエイターとのやりとり、数字の分析などを担当します。</dd><dt>こんな方に</dt><dd>SNSが好きな方、コツコツ数字を追うのが得意な方。</dd></dl></div><div class="job reveal"><span class="type">業務委託</span><h3>ライブ配信・出演・サポート</h3><dl><dt>仕事内容</dt><dd>ライブ配信への出演や、配信の準備・進行のサポートを担当します。</dd><dt>こんな方に</dt><dd>人前で話すのが好きな方、ライブ配信の出演や裏方に興味がある方。</dd></dl></div><div class="job reveal"><span class="type">インターン</span><h3>インターン</h3><dl><dt>仕事内容</dt><dd>ライブ配信の出演から、クリエイター支援やイベント運営まで、さまざまな業務を一緒に経験します。</dd><dt>こんな方に</dt><dd>学生の方、SNSコマースの仕事に挑戦したい方。</dd></dl></div></div><p class="note2">※働き方・報酬・勤務地は、ご経験やご希望をうかがったうえで面談にてご相談します。</p>
     </div>
   </section>
   <section class="sec" style="padding-top:0">

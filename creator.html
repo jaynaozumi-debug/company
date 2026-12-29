@@ -138,7 +138,7 @@
   .achv{ list-style:none; margin:6px 0 4px; padding:14px 0 0; border-top:2px dashed rgba(28,35,31,.25); display:flex; flex-direction:column; gap:8px; }
   .achv li{ display:flex; gap:10px; align-items:baseline; font-size:.86rem; font-weight:700; line-height:1.55; }
   .achv li::before{ content:"★"; color:var(--yellow-deep); flex:none; }
-  .achv b{ font-family:var(--display); font-weight:400; font-size:1.15rem; color:var(--green-deep); }
+  .achv b{ display:block; font-family:var(--display); font-weight:400; font-size:1.2rem; line-height:1.35; color:var(--green-deep); margin-top:2px; }
   .svc .tag{ font-family:var(--en); font-weight:900; font-size:.72rem; letter-spacing:.16em; color:var(--green-deep); }
   .svc .note{ font-size:.74rem; color:#5c6459; margin:0; }
   .svc-grid{ align-items:stretch; }
@@ -200,10 +200,11 @@
     .menu-btn{ display:block; }
     .story-grid,.svc-grid{ grid-template-columns:1fr; }
     .story-card:nth-child(n){ transform:none; }
-    .fp1{ left:-4%; top:13%; } .fp2{ right:-5%; top:11%; } .fp3{ left:-5%; bottom:8%; } .fp4{ right:-5%; bottom:6%; }
-    .st1{ left:36%; top:14%; width:84px; } .st3,.st2{ display:none; }
+    .hero{ min-height:auto; padding:300px 0 230px; }
+    .fp1{ left:-4%; top:98px; width:128px; } .fp2{ right:-5%; top:92px; width:118px; }
+    .st1{ left:50%; translate:-50% 0; top:150px; bottom:auto; width:82px; } .st3,.st2{ display:none; }
     .hero-title{ padding:0 22px; width:100%; } .hero-title .lede br{ display:none; }
-    .fp3,.fp4{ bottom:3%; width:110px; }
+    .fp3{ left:-5%; bottom:56px; width:112px; } .fp4{ right:-5%; bottom:40px; width:112px; }
   }
   @media (prefers-reduced-motion: reduce){
     *,*::before,*::after{ animation:none !important; transition:none !important; }
@@ -272,6 +273,7 @@
   .ai-hl p{ margin:0; font-weight:700; font-size:clamp(1.05rem,1.8vw,1.4rem); line-height:1.8; } .ai-hl b{ background:linear-gradient(transparent 62%, var(--yellow) 62%); }
   .ai-stat{ background:#def2fa !important; }
   @media (max-width:800px){ .ai-hl{ grid-template-columns:1fr; } }
+  .kimochi{ font-weight:700; font-size:clamp(1.05rem,1.8vw,1.35rem); margin:0 0 6px; } .kimochi b{ background:linear-gradient(transparent 62%, var(--yellow) 62%); }
   .collab-ph{ display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; background:#fff6c2 !important; } .collab-ph span{ font-size:3.4rem; line-height:1; } .collab-ph b{ font-family:var(--display); font-weight:400; font-size:1.4rem; }
   .note2{ font-size:.76rem; color:#5c6459; margin-top:16px; }
 
@@ -346,7 +348,7 @@
         <p class="crumb"><a href="/">TOP</a> ／ <a href="/service">事業内容</a> ／ TikTok Shopクリエイター事業</p>
         <p class="label"><svg viewBox="0 0 100 100"><use href="#sunflower"/></svg>CREATOR</p>
         <h1>TikTok Shop<br>クリエイター事業</h1>
-        <p class="lead">僕自身が発信者として、ショート動画で商品の魅力を届けて販売。そのノウハウをスクールで伝え、売れるクリエイターを育てています。</p>
+        <p class="lead">僕自身が発信者として、ショート動画で商品の魅力を届けて販売。そのノウハウをスクールで伝え、売れるクリエイターを育てています。現場を知っているからこそ、クリエイターの気持ちを最大限に理解しています。</p>
       </div>
       <div class="collage">
         <figure class="c1"><img src="img/ev-audience-c.jpg" alt="クリエイターが集まるイベント会場"></figure>
@@ -374,7 +376,7 @@
   <section class="sec">
     <div class="wrap">
       <div class="reveal"><p class="label"><svg viewBox="0 0 100 100"><use href="#sunflower"/></svg>WHAT WE DO</p><h2 class="big-title">発信して、<em>育てる</em>。</h2></div>
-      <div class="cards"><div class="card reveal"><div class="ph"><img src="img/hero-talk.jpg" alt="ライブコマースフェスティバルでの登壇" loading="lazy"></div><div class="bd"><span class="no">01</span><h3>自ら発信者として売る</h3><p>僕自身がクリエイターとして、ショート動画で商品の魅力を届けて販売。現場で数字をつくり続けています。</p></div></div><div class="card reveal" style="transition-delay:.1s"><div class="ph"><img src="img/ev-lecture.jpg" alt="スクールでの講義の様子" loading="lazy"></div><div class="bd"><span class="no">02</span><h3>スクールで育成</h3><p>自分で結果を出したやり方をそのまま教えるスクールを運営。最短3ヶ月でGMV1,000万円を超えるクリエイターが生まれています。</p></div></div><div class="card reveal" style="transition-delay:.2s"><div class="ph"><img src="img/story3-mingle.jpg" alt="クリエイターの交流会" loading="lazy"></div><div class="bd"><span class="no">03</span><h3>コミュニティを運営</h3><p>200名以上のクリエイターが集まり、情報を交換し合うコミュニティを運営しています。</p></div></div></div>
+      <p class="reveal kimochi">現場を知っているからこそ、<b>クリエイターの気持ちを最大限に理解</b>しています。</p><div class="cards"><div class="card reveal"><div class="ph"><img src="img/hero-talk.jpg" alt="ライブコマースフェスティバルでの登壇" loading="lazy"></div><div class="bd"><span class="no">01</span><h3>自ら発信者として売る</h3><p>僕自身がクリエイターとして、ショート動画で商品の魅力を届けて販売。現場で数字をつくり続けています。</p></div></div><div class="card reveal" style="transition-delay:.1s"><div class="ph"><img src="img/ev-lecture.jpg" alt="スクールでの講義の様子" loading="lazy"></div><div class="bd"><span class="no">02</span><h3>スクールで育成</h3><p>自分で結果を出したやり方をそのまま教えるスクールを運営。最短3ヶ月でGMV1,000万円を超えるクリエイターが生まれています。</p></div></div><div class="card reveal" style="transition-delay:.2s"><div class="ph"><img src="img/story3-mingle.jpg" alt="クリエイターの交流会" loading="lazy"></div><div class="bd"><span class="no">03</span><h3>コミュニティを運営</h3><p>200名以上のクリエイターが集まり、情報を交換し合うコミュニティを運営しています。</p></div></div></div>
     </div>
   </section>
   <section class="sec" style="padding-top:0">

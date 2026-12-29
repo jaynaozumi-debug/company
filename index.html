@@ -245,7 +245,7 @@
     <svg class="hero-sun-big" viewBox="0 0 100 100" aria-hidden="true"><use href="#sunflower"/></svg>
     <div id="petals" aria-hidden="true"></div>
 
-    <div class="float-ph fp1"><img src="img/hero-smiles2.jpg" alt=""></div>
+    <div class="float-ph fp1"><img src="img/story3-mingle.jpg" alt="" style="object-position:45% center"></div>
     <div class="float-ph fp2"><img src="img/ev-networking.jpg" alt="" style="object-position:center 70%"></div>
     <div class="float-ph fp3"><img src="img/hero-talk.jpg" alt=""></div>
     <div class="float-ph fp4"><img src="img/haier.jpg" alt="" style="object-position:center 30%"></div>
@@ -296,7 +296,7 @@
         </article>
         <article class="story-card reveal" style="transition-delay:.24s">
           <span class="story-num">03</span>
-          <div class="ph"><img src="img/story3-mingle.jpg" alt="クリエイターが集まる交流会の様子"></div>
+          <div class="ph"><img src="img/ev-audience-c.jpg" alt="クリエイターが集まるイベント会場の様子"></div>
           <div class="body">
             <h3>クリエイターと商品が集まる「経済圏」へ</h3>
             <p>魅力的な商品（Jam-packed）と、発信力を持つクリエイター（Jam session）が集まる場所。ひとつの大きな「Eコマース経済圏」としてのJAM STATEを築き上げます。</p>
@@ -398,7 +398,7 @@
   fill('pt2', partners.slice(half).concat(partners.slice(half)), n => `<div class="p-banner">${sun}${n}</div>`);
   document.getElementById('ptList').innerHTML = partners.map(n => `<li>${n}</li>`).join('');
 
-  const photos = ['ev-hall-c','ev-net2','ev-audience-c','hero-talk','story2-panel'];
+  const photos = ['ev-hall-c','ev-net2','hero-talk','story2-panel'];
   fill('gal', photos, p => `<figure><img src="img/${p}.jpg" alt="" loading="lazy"></figure>`);
 
   document.querySelectorAll('img').forEach(i => { const f = () => i.parentElement.classList.add('noimg'); if (i.complete && !i.naturalWidth) f(); else i.addEventListener('error', f); });

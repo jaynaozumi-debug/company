@@ -74,6 +74,9 @@
   .brand .sun{ width:28px; height:28px; flex:none; }
   .brand b{ font-size:1.05rem; font-weight:900; letter-spacing:0.08em; color:var(--ink); }
   header:not(.solid) .brand b{ color:var(--white); }
+  .brand b{ transition:color .2s; } header:not(.solid) .brand:hover b{ color:var(--yellow); } header.solid .brand:hover b, .brand:hover b{ color:var(--green); } header:not(.solid) .brand:hover b{ color:var(--yellow); }
+  .brand .sun{ transition:transform .3s; } .brand:hover .sun{ transform:rotate(90deg) scale(1.12); }
+
 
   nav.primary{ display:flex; align-items:center; gap:clamp(14px,3vw,36px); }
   nav.primary ul{ list-style:none; display:flex; gap:clamp(14px,3vw,30px); padding:0; }
@@ -261,6 +264,7 @@
   .proof.one img{ aspect-ratio:16/10; object-position:center; }
   .proof a:hover img{ transform:scale(1.05); }
   .proof-cap{ font-size:.74rem; color:#5c6459; margin:6px 0 0; }
+  .more{ display:inline-block; margin-top:16px; font-weight:900; color:var(--green-deep); text-decoration:none; border:2px solid var(--green-deep); border-radius:999px; padding:6px 16px; transition:background .2s,color .2s; } .more:hover{ background:var(--green-deep); color:#fff; }
 </style>
 </head>
 <body>
@@ -349,6 +353,7 @@
               <a href="img/rank3.jpg" target="_blank" rel="noopener"><img src="img/rank3.jpg" alt="売上急上昇ランキング2位" loading="lazy"></a>
             </div>
             <p class="proof-cap">※他のクリエイターの情報はぼかして掲載しています</p>
+            <a class="more" href="/creator">詳しく見る →</a>
         </div>
         <div class="service-card">
           <div class="service-photo"><img src="img/ev-lecture.jpg" alt="講演・セミナーの様子" loading="lazy"></div>
@@ -364,6 +369,7 @@
             </ul>
             <div class="proof one"><a href="img/event_panel.jpg" target="_blank" rel="noopener"><img src="img/event_panel.jpg" alt="ライブコマースフェスティバルでのトークセッション登壇" loading="lazy"></a></div>
             <p class="proof-cap">ライブコマースフェスティバル 2026 登壇</p>
+            <a class="more" href="/consulting">詳しく見る →</a>
         </div>
         <div class="service-card">
           <div class="service-photo"><img src="img/svc_affiliate.jpg" alt="スマートフォンでSNSを見る様子" loading="lazy"></div>
@@ -378,6 +384,7 @@
             </ul>
             <div class="proof one"><a href="img/haier.jpg" target="_blank" rel="noopener"><img src="img/haier.jpg" alt="Haier Japanとのライブ配信の告知" loading="lazy" style="object-position:top"></a></div>
             <p class="proof-cap">Haier Japanとのライブコラボ配信</p>
+            <a class="more" href="/affiliate">詳しく見る →</a>
         </div>
       </div>
     </div>

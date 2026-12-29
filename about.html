@@ -74,6 +74,9 @@
   .brand .sun{ width:28px; height:28px; flex:none; }
   .brand b{ font-size:1.05rem; font-weight:900; letter-spacing:0.08em; color:var(--ink); }
   header:not(.solid) .brand b{ color:var(--white); }
+  .brand b{ transition:color .2s; } header:not(.solid) .brand:hover b{ color:var(--yellow); } header.solid .brand:hover b, .brand:hover b{ color:var(--green); } header:not(.solid) .brand:hover b{ color:var(--yellow); }
+  .brand .sun{ transition:transform .3s; } .brand:hover .sun{ transform:rotate(90deg) scale(1.12); }
+
 
   nav.primary{ display:flex; align-items:center; gap:clamp(14px,3vw,36px); }
   nav.primary ul{ list-style:none; display:flex; gap:clamp(14px,3vw,30px); padding:0; }

@@ -249,7 +249,14 @@
     .service-grid, .link-grid{ grid-template-columns:1fr; }
     .hero-sun{ opacity:0.5; }
   }
+  .challenge{ padding:0 0 clamp(70px,9vw,120px); }
+  .ch-box{ position:relative; background:#ffb8c9; border:3px solid var(--ink); border-radius:36px; box-shadow:0 8px 0 var(--ink); padding:clamp(34px,5vw,70px) clamp(22px,5vw,70px); text-align:center; transform:rotate(-1deg); }
+  .ch-box .en{ font-weight:900; letter-spacing:.2em; font-size:.8rem; color:var(--ink); }
+  .ch-box h2{ font-family:"Dela Gothic One",sans-serif; font-weight:400; font-size:clamp(2.8rem,8vw,6.4rem); line-height:1.25; margin:.15em 0 .3em; color:var(--ink); }
+  .ch-box p{ max-width:34em; margin:0 auto; font-weight:700; line-height:2; color:var(--ink); }
+  @media (max-width:700px){ .ch-box{ transform:none; } }
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -341,6 +348,16 @@
             <span>／Naozumi Jay Kajino</span>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-white challenge">
+    <div class="wrap reveal">
+      <div class="ch-box">
+        <p class="en">MY MOTTO</p>
+        <h2>人生は、<br>挑戦だ！</h2>
+        <p>「やったことがない」は、できない理由にはなりません。新しいSNS、新しい売り方、新しいAI。変化の速い世界だからこそ、僕自身が挑戦し続けます。そして、一歩踏み出す人を全力で応援します。失敗も、次の挑戦へのいちばんの材料です。</p>
       </div>
     </div>
   </section>

@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /logo/
 Disallow: /meishi/
 Disallow: /preview/
 Disallow: /pdrn_focus_line/

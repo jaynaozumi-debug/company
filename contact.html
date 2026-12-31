@@ -232,6 +232,22 @@
   }
   form.contact-form input:focus, form.contact-form textarea:focus{ outline:none; border-color:var(--green); background:var(--white); box-shadow:0 0 0 3px var(--green-pale); }
   form.contact-form textarea{ min-height:110px; resize:vertical; }
+  form.contact-form .lb{ display:flex; align-items:center; gap:8px; font-size:0.82rem; font-weight:700; padding:0; }
+  form.contact-form em{ font-style:normal; font-size:.66rem; font-weight:800; padding:2px 7px; border-radius:999px; line-height:1.4; }
+  form.contact-form em.req{ background:#e8553d; color:#fff; } form.contact-form em.opt{ background:rgba(28,35,31,.1); color:rgba(28,35,31,.6); }
+  form.contact-form select{ font:inherit; padding:13px 40px 13px 14px; border-radius:12px; border:1.5px solid rgba(28,35,31,0.18); background:var(--cream) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231c231f' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center; color:var(--ink); appearance:none; -webkit-appearance:none; }
+  form.contact-form select:focus{ outline:none; border-color:var(--green); background-color:var(--white); box-shadow:0 0 0 3px var(--green-pale); }
+  form.contact-form .row2{ display:grid; grid-template-columns:1fr 1fr; gap:14px; } form.contact-form .row2[hidden], form.contact-form [hidden]{ display:none; }
+  form.contact-form fieldset{ border:none; margin:0; padding:0; } form.contact-form legend{ margin-bottom:8px; }
+  form.contact-form .chips{ display:flex; flex-wrap:wrap; gap:8px; }
+  form.contact-form .chips label{ display:block; cursor:pointer; }
+  form.contact-form .chips input{ position:absolute; opacity:0; pointer-events:none; }
+  form.contact-form .chips span{ display:inline-block; padding:9px 14px; border-radius:999px; border:1.5px solid rgba(28,35,31,0.18); background:var(--cream); font-size:.82rem; font-weight:700; transition:.15s; }
+  form.contact-form .chips input:checked + span{ background:var(--green); border-color:var(--green); color:#fff; }
+  form.contact-form .chips input:focus-visible + span{ box-shadow:0 0 0 3px var(--green-pale); }
+  form.contact-form .invalid, form.contact-form .invalid .chips span{ border-color:#e8553d !important; }
+  .form-err{ margin:0; color:#e8553d; font-weight:700; font-size:.85rem; } .form-note{ margin:0; font-size:.75rem; color:rgba(28,35,31,.6); }
+  @media (max-width:640px){ form.contact-form .row2{ grid-template-columns:1fr; } }
   form.contact-form button{ margin-top:6px; align-self:flex-start; border:none; cursor:pointer; font:inherit; }
 
   footer{
@@ -334,20 +350,96 @@
         </div>
         <div>
           <p class="eyebrow"><svg class="sun" viewBox="0 0 100 100"><use href="#sunflower"/></svg>FORM</p>
-          <form class="contact-form" id="contactForm">
+          <form class="contact-form" id="contactForm" novalidate>
             <label>
-              お名前
-              <input type="text" name="name" autocomplete="name" required>
+              <span class="lb">お問い合わせ種別<em class="req">必須</em></span>
+              <select name="type" required>
+                <option value="">選択してください</option>
+                <optgroup label="お仕事のご依頼・ご相談">
+                  <option>TikTok Shop・ライブコマースでの商品PR／販売</option>
+                  <option>SNSコンサルティング・アカウント運用</option>
+                  <option>クリエイター育成・セミナー・登壇のご依頼</option>
+                  <option>ブランドコラボ・商品タイアップ</option>
+                  <option>AIを使った動画制作・HP／LP制作</option>
+                  <option>その他のお仕事のご相談</option>
+                </optgroup>
+                <optgroup label="採用・提携">
+                  <option>TikTok Shopクリエイターとして提携したい</option>
+                  <option>運用スタッフ・ライブ配信スタッフに応募したい</option>
+                  <option>インターンに応募したい</option>
+                </optgroup>
+                <optgroup label="その他">
+                  <option>取材・メディア掲載のご依頼</option>
+                  <option>その他</option>
+                </optgroup>
+              </select>
+            </label>
+            <div class="row2">
+              <label>
+                <span class="lb">お名前<em class="req">必須</em></span>
+                <input type="text" name="name" autocomplete="name" placeholder="山田 太郎" required>
+              </label>
+              <label>
+                <span class="lb">ふりがな<em class="opt">任意</em></span>
+                <input type="text" name="kana" placeholder="やまだ たろう">
+              </label>
+            </div>
+            <fieldset class="aff">
+              <legend class="lb">ご所属<em class="req">必須</em></legend>
+              <div class="chips">
+                <label><input type="radio" name="aff" value="法人・団体" required><span>法人・団体</span></label>
+                <label><input type="radio" name="aff" value="個人事業主・フリーランス"><span>個人事業主・フリーランス</span></label>
+                <label><input type="radio" name="aff" value="学生"><span>学生</span></label>
+                <label><input type="radio" name="aff" value="個人（所属なし）"><span>個人（所属なし）</span></label>
+              </div>
+            </fieldset>
+            <div class="row2" id="orgRow" hidden>
+              <label>
+                <span class="lb"><span id="orgLabel">会社名・団体名</span><em class="req" id="orgReq">必須</em></span>
+                <input type="text" name="org" id="orgInput" autocomplete="organization">
+              </label>
+              <label id="deptWrap">
+                <span class="lb">部署・役職<em class="opt">任意</em></span>
+                <input type="text" name="dept" autocomplete="organization-title">
+              </label>
+            </div>
+            <div class="row2">
+              <label>
+                <span class="lb">メールアドレス<em class="req">必須</em></span>
+                <input type="email" name="email" autocomplete="email" placeholder="example@mail.com" required>
+              </label>
+              <label>
+                <span class="lb">電話番号<em class="opt">任意</em></span>
+                <input type="tel" name="tel" autocomplete="tel" placeholder="090-1234-5678">
+              </label>
+            </div>
+            <div class="row2" id="workRow" hidden>
+              <label>
+                <span class="lb">ご予算感<em class="opt">任意</em></span>
+                <select name="budget">
+                  <option value="">未定・相談したい</option>
+                  <option>〜30万円</option><option>30〜100万円</option><option>100〜300万円</option><option>300万円〜</option>
+                </select>
+              </label>
+              <label>
+                <span class="lb">ご希望の時期<em class="opt">任意</em></span>
+                <select name="when">
+                  <option value="">未定</option>
+                  <option>すぐにでも</option><option>1ヶ月以内</option><option>3ヶ月以内</option><option>半年以内</option>
+                </select>
+              </label>
+            </div>
+            <label id="snsRow" hidden>
+              <span class="lb">SNSアカウント<em class="opt">任意</em></span>
+              <input type="text" name="sns" placeholder="TikTok @xxxx／Instagram @xxxx など">
             </label>
             <label>
-              メールアドレス
-              <input type="email" name="email" autocomplete="email" required>
+              <span class="lb">お問い合わせ内容<em class="req">必須</em></span>
+              <textarea name="message" required placeholder="ご依頼内容やご質問をご記入ください"></textarea>
             </label>
-            <label>
-              お問い合わせ内容
-              <textarea name="message" required></textarea>
-            </label>
+            <p class="form-err" id="formErr" hidden>必須項目をご入力ください。</p>
             <button type="submit" class="pill pill-yellow">送信する</button>
+            <p class="form-note">※送信ボタンを押すと、入力内容が入ったメールアプリが開きます。そのままメールを送信してください。</p>
           </form>
         </div>
       </div>
@@ -395,13 +487,54 @@
     }
   });
 
-  document.getElementById('contactForm').addEventListener('submit', (e) => {
-    e.preventDefault();
-    const f = e.target;
-    const subject = `【お問い合わせ】${f.name.value}様より`;
-    const body = `お名前：${f.name.value}\nメールアドレス：${f.email.value}\n\n${f.message.value}`;
-    location.href = `mailto:jay.kajino@jam-state.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  });
+  (() => {
+    const f = document.getElementById('contactForm');
+    const workTypes = ['TikTok Shop・ライブコマースでの商品PR／販売','SNSコンサルティング・アカウント運用','クリエイター育成・セミナー・登壇のご依頼','ブランドコラボ・商品タイアップ','AIを使った動画制作・HP／LP制作','その他のお仕事のご相談'];
+    const recruitTypes = ['TikTok Shopクリエイターとして提携したい','運用スタッフ・ライブ配信スタッフに応募したい','インターンに応募したい'];
+    const orgRow = document.getElementById('orgRow'), orgInput = document.getElementById('orgInput');
+    const sync = () => {
+      const t = f.type.value, aff = (f.querySelector('input[name=aff]:checked')||{}).value || '';
+      document.getElementById('workRow').hidden = !workTypes.includes(t);
+      document.getElementById('snsRow').hidden = !recruitTypes.includes(t);
+      const conf = {'法人・団体':['会社名・団体名',true,true],'個人事業主・フリーランス':['屋号・活動名',false,false],'学生':['学校名',true,false]}[aff];
+      orgRow.hidden = !conf;
+      if (conf) {
+        document.getElementById('orgLabel').textContent = conf[0];
+        orgInput.required = conf[1];
+        const r = document.getElementById('orgReq'); r.textContent = conf[1] ? '必須' : '任意'; r.className = conf[1] ? 'req' : 'opt';
+        document.getElementById('deptWrap').hidden = !conf[2];
+      } else { orgInput.required = false; }
+    };
+    const q = new URLSearchParams(location.search).get('type');
+    if (q === 'recruit') f.type.value = 'TikTok Shopクリエイターとして提携したい';
+    if (q === 'intern') f.type.value = 'インターンに応募したい';
+    f.addEventListener('change', sync); sync();
+    const clear = (e) => { const el = e.target.type === 'radio' ? e.target.closest('fieldset') : e.target; if (el && el.classList) el.classList.remove('invalid'); if (!f.querySelector('.invalid')) document.getElementById('formErr').hidden = true; };
+    f.addEventListener('input', clear); f.addEventListener('change', clear);
+    f.addEventListener('submit', (e) => {
+      e.preventDefault();
+      f.querySelectorAll('.invalid').forEach(el => el.classList.remove('invalid'));
+      const bad = [...f.querySelectorAll('[required]')].filter(el => !el.closest('[hidden]') && !el.checkValidity());
+      if (bad.length) {
+        bad.forEach(el => (el.type === 'radio' ? el.closest('fieldset') : el).classList.add('invalid'));
+        document.getElementById('formErr').hidden = false; bad[0].focus(); return;
+      }
+      document.getElementById('formErr').hidden = true;
+      const v = n => (f[n] && !f[n].closest('[hidden]') && f[n].value.trim()) || '';
+      const aff = f.querySelector('input[name=aff]:checked').value;
+      const who = v('org') ? `${v('org')} ` : '';
+      const subject = `【お問い合わせ：${f.type.value}】${who}${v('name')}様`;
+      const lines = [
+        ['お問い合わせ種別', f.type.value], ['お名前', v('name')], ['ふりがな', v('kana')], ['ご所属', aff],
+        [document.getElementById('orgLabel').textContent, v('org')], ['部署・役職', v('dept')],
+        ['メールアドレス', v('email')], ['電話番号', v('tel')],
+        ['ご予算感', workTypes.includes(f.type.value) ? (f.budget.value || '未定・相談したい') : ''],
+        ['ご希望の時期', workTypes.includes(f.type.value) ? (f.when.value || '未定') : ''], ['SNSアカウント', v('sns')]
+      ].filter(([, x]) => x).map(([k, x]) => `${k}：${x}`);
+      const body = lines.join('\n') + `\n\n■お問い合わせ内容\n${v('message')}`;
+      location.href = `mailto:jay.kajino@jam-state.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  })();
 
   document.getElementById('year').textContent = new Date().getFullYear();
 </script>
